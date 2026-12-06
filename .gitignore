@@ -1,0 +1,8 @@
+# Il disco è protetto da copyright: mai nel repository
+*.bin
+*.iso
+*.cue
+*.img
+.DS_Store
+pacchetto/
+*.zip
