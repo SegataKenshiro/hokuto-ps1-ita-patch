@@ -7,7 +7,7 @@ La modalità storia racconta una vicenda originale in sei capitoli, con scene an
 parlate**: nel gioco non c'è nemmeno una riga di testo da leggere. La patch aggiunge i
 **sottotitoli in italiano** a ogni battuta e traduce tutte le scritte del gioco.
 
-**Versione 1.0 — 6 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
+**Versione 1.1 — 28 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
 oppure dalla cartella [`patch`](patch).
 
 | | | |
@@ -43,10 +43,10 @@ Il disco non è incluso e non lo sarà mai.
 
 | | |
 |---|---|
-| Dimensione | 390.700.128 byte |
-| CRC32 | `DEC118F9` |
-| MD5 | `FD844958EEB063C73FB2297F876D96F9` |
-| SHA-1 | `53EC19F764F514FB76A61DF9D7F17874224D67F3` |
+| Dimensione | 391.302.240 byte |
+| CRC32 | `6DE58733` |
+| MD5 | `3BC87D3085B333D576FD68F044312906` |
+| SHA-1 | `D830BB9E046481015C2DF8FAF4E8979CC20724AB` |
 
 3. Usa il file `.cue` italiano che trovi nello zip della release, oppure scrivine uno così:
 
@@ -71,16 +71,31 @@ Provata con l'emulatore Mednafen. Il disco è pensato per funzionare anche su Pl
 - La schermata delle password con i nomi dei punti di pressione e «Colpisci i punti di pressione!».
 - La lotta: i nomi dei lottatori, la barra (Vita, Tecnica, Carica, Aura), la schermata VS,
   Vincitore, Continui? Sì/No, Pausa.
+- Il menu delle tecniche durante la lotta e la schermata di scelta del lottatore.
+- Le frasi dei lottatori: alla scelta, durante i colpi e alla vittoria (sottotitolate).
+- I cartelli di fine capitolo e del castello, l'avviso «Nuovo lottatore!».
 - I titoli di coda, rifatti in italiano, e «Fine» al posto dell'ideogramma finale.
 - La riga del copyright sotto il titolo.
 
 Le password funzionano come nel gioco originale.
+
+## Novità della 1.1
+
+- Tradotto il menu delle tecniche nei combattimenti, che era rimasto in giapponese.
+- Sottotitoli anche nelle scene animate dei combattimenti e nelle frasi dei lottatori.
+- Aggiunte le battute della storia che mancavano, compresa l'introduzione.
+- Tradotte la scelta del lottatore, i cartelli di fine capitolo e del castello, l'avviso del nuovo lottatore.
+- Dialoghi riletti e corretti.
+
+La patch va applicata al disco giapponese originale, non a quello già tradotto con la 1.0. Le password
+restano valide; i salvataggi istantanei dell'emulatore fatti con la 1.0 non vanno usati.
 
 ## Il testo
 
 La cartella [`testo`](testo) contiene il testo italiano:
 
 - `capitolo-1.txt` … `capitolo-6.txt` — tutti i sottotitoli, nell'ordine in cui compaiono.
+- `frasi-di-lotta.txt` — le frasi dei combattimenti.
 - `lottatori.txt` — i nomi dei lottatori.
 - `titoli-di-coda.txt` — i titoli di coda.
 

@@ -22,14 +22,14 @@ Andiamo, Bat. Alla Capitale Centrale.
 Oh, Kenshiro. Benvenuto.
 Toki... sei vivo?
 Ho già abbandonato la lotta. Ora vivo in questo piccolo villaggio, con i bambini e con chi soffre di malattia.
-Toki, il mondo è ripiombato nel caos. Il Nanto, il Gento...
+Toki, il mondo è ripiombato nel caos. Nanto, Gento...
 E l'Hokuto Mumyo-ken si è messo in moto.
 Cosa? L'Hokuto oscuro! L'Hokuto Mumyo-ken è il nemico più terribile che tu abbia mai affrontato, Kenshiro!
-Devi padroneggiare sette pugni. Senza di essi, non potrai sconfiggere l'Hokuto Mumyo-ken.
+Devi padroneggiare i sette pugni segreti. Senza di essi, non potrai sconfiggere l'Hokuto Mumyo-ken.
 Si sono radunati quelli che vogliono arruolarsi?
 Oh, sembri forte, fratello. Tu vai bene, sali.
 Vengo anch'io.
-Oh, signor Mish! Che furbo. Se volevi diventare uno degli uomini di Barebi bastava dirlo. Su, salite, salite!
+Oh, signor Mish! Che birbante. Se volevi diventare uno degli uomini di Barebi bastava dirlo. Su, salite, salite!
 Tu non devi salire.
 Ahi ahi ahi! Che ti prende?
 Bah, nessuno ha detto di voler fare il soldato. Prendiamo solo in prestito la nave.
@@ -69,7 +69,7 @@ A quanto pare non hai ancora ritrovato la memoria.
 C-cosa? Kenshiro! Sei stato tu a uccidere mio padre!
 Mish! No! Non è così!
 Combatti, Kenshiro!
-E sia. Accetto il tuo pugno.
+E sia. Affronterò i tuoi pugni.
 Ken, perché?
 Mish, c'è un solo modo per restituirti la memoria:
 risvegliare con i miei pugni il tuo istinto di combattente.
@@ -82,7 +82,7 @@ Sì.
 Mish, combattendo si è risvegliato in te il sangue di tuo padre Falco...
 ...e la memoria ti è tornata.
 Mia madre è Myu, mio padre Falco. Nelle mie vene scorre il sangue del legittimo erede del Gento Koken!
-Sì. Sei il figlio del fiero Falco il Dorato. Chi devi combattere è il falso erede seduto su quel trono: Barebi.
+Sì. Sei il figlio del fiero Falco il Dorato. Il nemico da combattere è il falso erede seduto su quel trono: Barebi.
 Barebi, tu non avrai mai il mio perdono!
 Per l'onore del nostro Gento Koken, e per il rimpianto di mio padre!
 Ah, non avvicinarti! Ehi, non avvicinarti!
@@ -90,7 +90,7 @@ I-io pensavo da sempre di cederti il titolo di erede. Quindi, ti prego, risparmi
 Cosa?
 Mish!
 Stupido! Figurati se cedo il titolo di erede a uno come te!
-Non hai ancora capito il peso del legittimo erede del Gento Koken. Una ferita così non basta a distruggere il mio corpo.
+Non hai ancora capito quanto pesa essere il legittimo erede del Gento Koken. Una ferita così non basta a distruggermi.
 Ah... brucia!
 Muori!
 Ce l'ha fatta!
@@ -101,3 +101,10 @@ Ma ho sentito che è stata trasferita sull'isola di Shura.
 Capisco.
 Maledizione...
 Rin, ti troverò, costi quel che costi.
+Eh eh eh eh... Arrivo!
+Ah, Mi... Mish? Ah, Mish, che ne dici? Non vuoi lavorare per il signor Barebi, nella Capitale Centrale?
+Ci metto io una buona parola. Dal signor Barebi avrai da mangiare per tutta la vita. E ci sono pure belle donne.
+Capisco... come temevo... Ho sentito una strana voce. Pare ci sia una prigione dove rinchiudono solo donne...
+Forse Rin è là...
+Kenshiro, vi prego, aiutate mio figlio Mish. Per Falco, il mio promesso sposo, e per l'onore di Gento.
+Barebi è nella stanza in cima alle scale, qui in fondo.

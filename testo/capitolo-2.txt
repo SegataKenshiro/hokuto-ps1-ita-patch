@@ -20,7 +20,7 @@ Col tempo imparò le arti marziali e, pur essendo donna, divenne l'erede del Nan
 Erede del Suicho-ken...
 Capisco. Hai ereditato il Suicho-ken di Rei, l'uomo della giustizia.
 Mamma, stai bene?
-Sì. Quando hanno attaccato il villaggio ci siamo rifugiati con l'anziano. Lui è Kenshiro.
+Sì. Quando hanno attaccato il villaggio, siamo fuggiti con l'anziano sul monte qui dietro. Lui è Kenshiro.
 Eh? S-scusami.
 Zaki, il villaggio non l'ha attaccato Hokuto. È stato Nanto.
 Nanto? Perché Nanto?
@@ -107,3 +107,8 @@ P-padre...
 Padre!
 Galan, anche tu hai vissuto il destino solitario della stella del sovrano.
 Riposa in pace.
+Galan. Le innumerevoli ferite sul tuo corpo...
+...te le sei fatte da solo, ogni volta che hai spezzato un legame d'amore.
+Anche tu, proprio perché amavi troppo, hai vissuto rinunciando all'amore.
+La leggenda del guerriero più forte è crollata. Ma Zaki, o forse suo figlio, la erediterà.
+Va bene così, Galan.
