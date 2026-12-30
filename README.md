@@ -58,9 +58,8 @@ FILE "Hokuto no Ken (Japan) (Italiano).bin" BINARY
 
 Il disco italiano è un po' più lungo dell'originale: è normale.
 
-Provata con l'emulatore Mednafen. Il disco è pensato per funzionare anche su PlayStation vera
-(masterizzato), ma non è ancora stato provato su hardware originale: segnalazioni benvenute nelle
-[Issues](../../issues).
+Provata su PlayStation vera e con l'emulatore Mednafen: tutti e sei i capitoli e il finale
+controllati a schermo. Segnalazioni benvenute nelle [Issues](../../issues).
 
 ## Cosa è tradotto
 
