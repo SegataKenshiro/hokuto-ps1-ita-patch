@@ -111,3 +111,7 @@ La cartella [`testo`](testo) contiene il testo italiano:
 
 Opera amatoriale gratuita, non affiliata a Banpresto, Bandai Namco, Toei Animation né ai titolari
 dei diritti di Hokuto no Ken.
+
+## Sostienimi
+
+Il mio lavoro è gratis e lo resterà sempre ma, se ti va, puoi offrirmi un caffè su [Ko-fi](https://ko-fi.com/segatakenshiro)!
